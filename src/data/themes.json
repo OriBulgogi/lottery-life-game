@@ -1,0 +1,429 @@
+[
+  {
+    "cls": "stocks",
+    "title": "주식",
+    "emoji": "📈",
+    "defaultOption": "balanced",
+    "options": [
+      {
+        "id": "aggressive",
+        "label": "공격형",
+        "emoji": "🔥",
+        "desc": "10배 아니면 0. 심장이 튼튼해야 한다.",
+        "items": [
+          {
+            "id": "lev3",
+            "name": "나스닥 3배 레버리지 ETF",
+            "emoji": "🚀",
+            "weight": 0.4,
+            "mean": 0.123,
+            "sd": 0.55,
+            "yield": 0
+          },
+          {
+            "id": "meme",
+            "name": "밈코인 $GAEMI",
+            "emoji": "🐜",
+            "weight": 0.25,
+            "mean": 0.083,
+            "sd": 0.95,
+            "yield": 0
+          },
+          {
+            "id": "battery",
+            "name": "2차전지 대장주",
+            "emoji": "🔋",
+            "weight": 0.35,
+            "mean": 0.093,
+            "sd": 0.45,
+            "yield": 0
+          }
+        ]
+      },
+      {
+        "id": "balanced",
+        "label": "중립형",
+        "emoji": "⚖️",
+        "desc": "남들 다 사는 거. 잠은 잘 수 있다.",
+        "items": [
+          {
+            "id": "sp500",
+            "name": "S&P500 ETF",
+            "emoji": "🇺🇸",
+            "weight": 0.45,
+            "mean": 0.052,
+            "sd": 0.17,
+            "yield": 0.012
+          },
+          {
+            "id": "chip",
+            "name": "국민 반도체주",
+            "emoji": "💾",
+            "weight": 0.35,
+            "mean": 0.052,
+            "sd": 0.3,
+            "yield": 0.02
+          },
+          {
+            "id": "platform",
+            "name": "K-플랫폼주",
+            "emoji": "📱",
+            "weight": 0.2,
+            "mean": 0.022,
+            "sd": 0.32,
+            "yield": 0
+          }
+        ]
+      },
+      {
+        "id": "safe",
+        "label": "안전형",
+        "emoji": "🛡️",
+        "desc": "재미는 없지만 망하지도 않는다.",
+        "items": [
+          {
+            "id": "telecom",
+            "name": "배당왕 통신주",
+            "emoji": "📡",
+            "weight": 0.35,
+            "mean": 0.022,
+            "sd": 0.12,
+            "yield": 0.05
+          },
+          {
+            "id": "bond_etf",
+            "name": "국고채 10년 ETF",
+            "emoji": "📜",
+            "weight": 0.45,
+            "mean": 0.012,
+            "sd": 0.06,
+            "yield": 0.03
+          },
+          {
+            "id": "gold",
+            "name": "금 ETF",
+            "emoji": "🥇",
+            "weight": 0.2,
+            "mean": 0.042,
+            "sd": 0.15,
+            "yield": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cls": "realEstate",
+    "title": "부동산",
+    "emoji": "🏢",
+    "defaultOption": "mixed",
+    "options": [
+      {
+        "id": "gangnam",
+        "label": "강남 아파트",
+        "emoji": "🏙️",
+        "desc": "불패 신화. 단, 세금 고지서도 불패.",
+        "items": [
+          {
+            "id": "gangnam_apt",
+            "name": "강남 34평 아파트",
+            "emoji": "🏙️",
+            "weight": 1,
+            "mean": 0.024,
+            "sd": 0.12,
+            "yield": 0.008
+          }
+        ]
+      },
+      {
+        "id": "building",
+        "label": "꼬마빌딩 건물주",
+        "emoji": "🏢",
+        "desc": "조물주 위에 건물주. 세입자 위에 세입자 민원.",
+        "items": [
+          {
+            "id": "mini_building",
+            "name": "역세권 5층 꼬마빌딩",
+            "emoji": "🏢",
+            "weight": 1,
+            "mean": 0.0,
+            "sd": 0.08,
+            "yield": 0.035
+          }
+        ]
+      },
+      {
+        "id": "land",
+        "label": "지방 땅 투기",
+        "emoji": "🌾",
+        "desc": "\"여기 신도시 들어온대\" — 부동산 아저씨",
+        "items": [
+          {
+            "id": "farmland",
+            "name": "신도시 예정지(카더라) 논 3만 평",
+            "emoji": "🌾",
+            "weight": 1,
+            "mean": 0.034,
+            "sd": 0.4,
+            "yield": 0.002
+          }
+        ]
+      },
+      {
+        "id": "mixed",
+        "label": "분산 투자",
+        "emoji": "🧩",
+        "desc": "아파트 하나, 오피스텔 셋. 월세가 꼬박꼬박.",
+        "items": [
+          {
+            "id": "metro_apt",
+            "name": "수도권 아파트",
+            "emoji": "🏘️",
+            "weight": 0.55,
+            "mean": 0.018,
+            "sd": 0.09,
+            "yield": 0.01
+          },
+          {
+            "id": "officetel",
+            "name": "오피스텔 3채",
+            "emoji": "🏬",
+            "weight": 0.45,
+            "mean": -0.012,
+            "sd": 0.06,
+            "yield": 0.045
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cls": "business",
+    "title": "사업",
+    "emoji": "🏪",
+    "defaultOption": "chicken",
+    "options": [
+      {
+        "id": "chicken",
+        "label": "치킨 프랜차이즈",
+        "emoji": "🍗",
+        "desc": "모든 길은 치킨집으로 통한다.",
+        "items": [
+          {
+            "id": "chicken_shop",
+            "name": "황금닭 프랜차이즈 3개 지점",
+            "emoji": "🍗",
+            "weight": 1,
+            "mean": 0.007,
+            "sd": 0.3,
+            "yield": 0.12
+          }
+        ]
+      },
+      {
+        "id": "cafe",
+        "label": "감성 카페",
+        "emoji": "☕",
+        "desc": "인테리어에 5억. 아메리카노 4,500원.",
+        "items": [
+          {
+            "id": "cafe_shop",
+            "name": "성수동 감성 카페 '로또'",
+            "emoji": "☕",
+            "weight": 1,
+            "mean": 0.012,
+            "sd": 0.25,
+            "yield": 0.06
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "label": "유튜브 기획사",
+        "emoji": "🎬",
+        "desc": "떡상하면 재벌, 떡락하면 추억.",
+        "items": [
+          {
+            "id": "mcn",
+            "name": "MCN '1등엔터'",
+            "emoji": "🎬",
+            "weight": 1,
+            "mean": 0.07,
+            "sd": 0.6,
+            "yield": 0.08
+          }
+        ]
+      },
+      {
+        "id": "ai",
+        "label": "AI 스타트업",
+        "emoji": "🤖",
+        "desc": "매출은 없지만 비전은 있다. 돈을 태우며 유니콘을 노린다.",
+        "items": [
+          {
+            "id": "ai_startup",
+            "name": "AI 스타트업 '로또GPT'",
+            "emoji": "🤖",
+            "weight": 1,
+            "mean": 0.1,
+            "sd": 0.8,
+            "yield": -0.03
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cls": "flex",
+    "title": "플렉스",
+    "emoji": "💎",
+    "defaultOption": "luxury",
+    "options": [
+      {
+        "id": "cars",
+        "label": "슈퍼카 컬렉터",
+        "emoji": "🏎️",
+        "desc": "차는 사는 순간 반값. 하지만 멋은 두 배.",
+        "items": [
+          {
+            "id": "lambo",
+            "name": "람보르기니 (노랑)",
+            "emoji": "🏎️",
+            "weight": 0.5,
+            "mean": -0.1,
+            "sd": 0.05,
+            "yield": -0.03
+          },
+          {
+            "id": "ferrari",
+            "name": "페라리 (빨강)",
+            "emoji": "🏁",
+            "weight": 0.5,
+            "mean": -0.07,
+            "sd": 0.05,
+            "yield": -0.03
+          }
+        ]
+      },
+      {
+        "id": "luxury",
+        "label": "명품 쇼핑",
+        "emoji": "👜",
+        "desc": "에르메스는 오른다던데? (진짜일까?)",
+        "items": [
+          {
+            "id": "birkin",
+            "name": "에르메스 버킨 7개",
+            "emoji": "👜",
+            "weight": 0.5,
+            "mean": 0.025,
+            "sd": 0.1,
+            "yield": 0
+          },
+          {
+            "id": "rolex",
+            "name": "롤렉스 데이토나 3개",
+            "emoji": "⌚",
+            "weight": 0.5,
+            "mean": 0.015,
+            "sd": 0.12,
+            "yield": 0
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "365일 호캉스",
+        "emoji": "🏝️",
+        "desc": "남는 건 사진뿐. 그 사진도 클라우드 용량 초과.",
+        "items": [
+          {
+            "id": "yacht",
+            "name": "중고 요트 '로또호'",
+            "emoji": "🛥️",
+            "weight": 1,
+            "mean": -0.08,
+            "sd": 0.05,
+            "yield": -0.05
+          }
+        ]
+      },
+      {
+        "id": "influencer",
+        "label": "플렉스 인플루언서",
+        "emoji": "📸",
+        "desc": "플렉스를 찍어 올려 플렉스 비용을 번다. 이론상 무한동력.",
+        "items": [
+          {
+            "id": "insta",
+            "name": "인스타 '@lotto_flex_king'",
+            "emoji": "📸",
+            "weight": 1,
+            "mean": -0.021,
+            "sd": 0.5,
+            "yield": 0.25
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cls": "safe",
+    "title": "예금",
+    "emoji": "🏦",
+    "defaultOption": "bank",
+    "options": [
+      {
+        "id": "bank",
+        "label": "시중은행 예금",
+        "emoji": "🏦",
+        "desc": "지점장이 직접 커피를 타 준다.",
+        "items": [
+          {
+            "id": "deposit",
+            "name": "5개 은행 분산 정기예금",
+            "emoji": "🏦",
+            "weight": 1,
+            "mean": 0,
+            "sd": 0,
+            "yield": 0.03
+          }
+        ]
+      },
+      {
+        "id": "bond",
+        "label": "국채",
+        "emoji": "📜",
+        "desc": "나라가 망하지 않는 한 안전하다.",
+        "items": [
+          {
+            "id": "gov_bond",
+            "name": "국고채 30년물",
+            "emoji": "📜",
+            "weight": 1,
+            "mean": 0.0,
+            "sd": 0.05,
+            "yield": 0.033
+          }
+        ]
+      },
+      {
+        "id": "mattress",
+        "label": "장판 밑 현금",
+        "emoji": "🛏️",
+        "desc": "은행은 못 믿는다. 내 장판은 믿는다.",
+        "items": [
+          {
+            "id": "under_mat",
+            "name": "장판 밑 5만 원권 다발",
+            "emoji": "🛏️",
+            "weight": 1,
+            "mean": 0.005,
+            "sd": 0,
+            "yield": 0
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+# 의존성·빌드
+node_modules
+dist
+*.tsbuildinfo
+
+# 배포 도구가 만드는 폴더
+.vercel
+.netlify
+.wrangler
+
+# 환경 변수·로그·OS
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# 개인 설정 (launch.json은 공유)
+.claude/settings.local.json

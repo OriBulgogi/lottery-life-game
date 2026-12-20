@@ -1,0 +1,105 @@
+{
+  "code": "kr",
+  "name": "대한민국",
+  "_note": "근사치. 통계청 생명표(완전생명표)와 사망원인통계로 교체 예정",
+  "mortality": [
+    {
+      "fromAge": 0,
+      "q": 0.0025
+    },
+    {
+      "fromAge": 1,
+      "q": 0.0002
+    },
+    {
+      "fromAge": 5,
+      "q": 0.0001
+    },
+    {
+      "fromAge": 15,
+      "q": 0.0003
+    },
+    {
+      "fromAge": 25,
+      "q": 0.0005
+    },
+    {
+      "fromAge": 35,
+      "q": 0.001
+    },
+    {
+      "fromAge": 45,
+      "q": 0.0023
+    },
+    {
+      "fromAge": 55,
+      "q": 0.005
+    },
+    {
+      "fromAge": 65,
+      "q": 0.012
+    },
+    {
+      "fromAge": 75,
+      "q": 0.035
+    },
+    {
+      "fromAge": 85,
+      "q": 0.11
+    },
+    {
+      "fromAge": 95,
+      "q": 0.28
+    }
+  ],
+  "deathCauses": [
+    {
+      "cause": "사고",
+      "weight": 0.03
+    },
+    {
+      "cause": "기타 질환",
+      "weight": 0.15
+    },
+    {
+      "cause": "암",
+      "weight": 0.24,
+      "minAge": 20
+    },
+    {
+      "cause": "심장 질환",
+      "weight": 0.09,
+      "minAge": 30
+    },
+    {
+      "cause": "폐렴",
+      "weight": 0.08,
+      "minAge": 50
+    },
+    {
+      "cause": "뇌혈관 질환",
+      "weight": 0.07,
+      "minAge": 40
+    },
+    {
+      "cause": "자살",
+      "weight": 0.04,
+      "minAge": 12
+    },
+    {
+      "cause": "당뇨병",
+      "weight": 0.03,
+      "minAge": 40
+    },
+    {
+      "cause": "알츠하이머병",
+      "weight": 0.03,
+      "minAge": 65
+    },
+    {
+      "cause": "노환",
+      "weight": 0.08,
+      "minAge": 80
+    }
+  ]
+}

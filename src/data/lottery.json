@@ -1,0 +1,33 @@
+{
+  "_note": "돈 단위: 만 원. 게임을 시작하면 무조건 1등. 세전 당첨금 범위.",
+  "grossMin": 150000,
+  "grossMax": 350000,
+  "pacing": {
+    "minGap": 2,
+    "maxGap": 4
+  },
+  "economy": {
+    "inflation": 0.02,
+    "richLivingCost": 1.0
+  },
+  "luck": [
+    {
+      "id": "investor",
+      "label": "투자한 만큼 악재도 따라온다",
+      "condition": {
+        "investedPct": ">=30"
+      },
+      "bad": 3
+    },
+    {
+      "id": "flexer",
+      "label": "플렉스하다 보면 의외로 터진다",
+      "condition": {
+        "anyFlags": [
+          "path_flex"
+        ]
+      },
+      "good": 2.7
+    }
+  ]
+}

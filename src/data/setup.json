@@ -1,0 +1,90 @@
+{
+  "_note": "돈 단위: 만 원",
+  "ages": [
+    {
+      "age": 25,
+      "label": "20대"
+    },
+    {
+      "age": 35,
+      "label": "30대"
+    },
+    {
+      "age": 45,
+      "label": "40대"
+    },
+    {
+      "age": 55,
+      "label": "50대"
+    },
+    {
+      "age": 65,
+      "label": "60대"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "office",
+      "label": "회사원",
+      "income": 4800,
+      "livingCost": 3300,
+      "retireAge": 60,
+      "pension": 1300
+    },
+    {
+      "id": "civil",
+      "label": "공무원",
+      "income": 4300,
+      "livingCost": 3000,
+      "retireAge": 60,
+      "pension": 2000
+    },
+    {
+      "id": "shop",
+      "label": "자영업자",
+      "income": 5000,
+      "livingCost": 3700,
+      "retireAge": 70,
+      "pension": 900
+    },
+    {
+      "id": "freelance",
+      "label": "프리랜서",
+      "income": 3800,
+      "livingCost": 2900,
+      "retireAge": 65,
+      "pension": 800
+    },
+    {
+      "id": "parttime",
+      "label": "아르바이트생",
+      "income": 2300,
+      "livingCost": 2100,
+      "retireAge": 65,
+      "pension": 700
+    }
+  ],
+  "wealth": [
+    {
+      "id": "tight",
+      "label": "빠듯함",
+      "desc": "통장은 늘 바닥이고 학자금 대출이 남아 있다.",
+      "cash": 500,
+      "debt": 3000
+    },
+    {
+      "id": "normal",
+      "label": "보통",
+      "desc": "전세에 살며 적금을 붓고 있다.",
+      "cash": 7000,
+      "debt": 0
+    },
+    {
+      "id": "comfy",
+      "label": "여유 있음",
+      "desc": "모아둔 돈도 꽤 있고, 대출도 꽤 있다.",
+      "cash": 71000,
+      "debt": 25000
+    }
+  ]
+}
